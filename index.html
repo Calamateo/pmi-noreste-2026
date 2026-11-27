@@ -79,6 +79,7 @@ html,body{margin:0;height:100%;background:#070708;overflow:hidden;font-family:'I
 @keyframes blink{50%{opacity:0}}
 /* sin animación: slides 1, 25 y 28 */
 #cover,#cover *,#pm-ia,#pm-ia *,#pregunta-final,#pregunta-final *{animation:none!important;transition:none!important}
+#cover>*:not([style*="position:absolute"]),#pm-ia>*:not([style*="position:absolute"]),#pregunta-final>*:not([style*="position:absolute"]){position:relative}
 @media (prefers-reduced-motion:reduce){.slide *,.slide{animation:none!important;transition:none!important}}
 </style>
 </head>
